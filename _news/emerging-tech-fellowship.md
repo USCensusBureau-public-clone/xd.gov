@@ -1,16 +1,16 @@
 ---
 title: xD Launches the Emerging Technology Fellowship
-publish_date: 2019-10-01
-permalink: /news/emerging-tech-fellowship/
+publish_date: 2020-10-01
+permalink: /news/emerging-tech-fellowship
 ---
 <p>
-  As part of its mission to improve government services through the research
-  and application of artificial intelligence, xD is launching the xD Emerging
+  As part of its mission to advance the delivery of data-driven services
+  through new and transformative technologies, xD is launching the Emerging
   Technology Fellowship to recruit the best and brightest technologists and
-  innovators to join the federal workforce. Fellows will be accepted on a rolling basis
-  across a number of roles, including machine learning engineers, data 
-  scientists, backend engineers, and project managers, to support the U.S.
-  Census Bureau and other federal agencies.
+  innovators to join the Census Bureau. Fellows will be accepted on a rolling
+  basis across a number of skillsets, including machine learning, data
+  science, backend engineering, and project managers to work on mission-critical
+  technology challenges at the Census Bureau and other partner agencies.
 </p>
 <p>
   To learn more and see what roles we’re currently recruiting for, head over to
