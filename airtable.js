@@ -1,7 +1,7 @@
 const fs = require('fs');
 const Airtable = require('airtable');
 
-const base = new Airtable({apiKey: '***REMOVED***'}).base('appuZMt69pZnTis2t');
+const base = new Airtable({apiKey: process.env.AIRTABLE_API_KEY}).base('appuZMt69pZnTis2t');
 const xdContent = {};
 const cacheFilePath = './airtable-cache.json';
 const newsFilePath = './collections/_import/news.md';
